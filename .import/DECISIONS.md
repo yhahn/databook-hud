@@ -323,3 +323,5 @@ R, the book, and cards.md's pictures, and nothing else.
     READMEs say FIPS is text. And proper gathers a table of its own with
     `_end_line`, `footnotes` (G17): the B5 check of kinds leaves it out.
     Neither is a change of data. Undo: git.
+
+45. **Exempt: R7, every page is the importer's; its shape is the importer's (the seat, 11-28)**: README.md, FAQ.md and every rents, limits and lihtc page are written by their importers (README.md: "nothing here is edited by hand"); the hand writes only .import/reading.md and .import/faq.md. Undo: git.

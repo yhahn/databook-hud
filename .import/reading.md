@@ -27,6 +27,61 @@ whose rents HUD sets by town, is left out of them, as in faq.md); a
 state's figures are its places', its counties or in New England its
 towns. A median is of places, each counted once, not of people.
 
+Drafted by a deputy of the seat (2026-11-28) for the person's yes; not yet settled.
+(SPEC R1: the sheet is the next five sections; the questions and findings
+below them are R2 and R3, as before.)
+
+## Readers
+
+- Anyone asking whether rent has outrun income: a journalist, a housing
+  advocate, a student, a council staffer. They read the front page and a
+  state's page, on a laptop or a phone, and stop at the first screen.
+- Someone who needs one number: a place's rent or income limit in a year.
+  They go straight to the place's page.
+- The person and their agents: where each fact comes from, and where a new
+  one goes.
+
+## Spine
+
+- Kind: a place. The nation on the front page, a state on its page, a county
+  (in New England a town) on its own pages (DECISIONS 32).
+- What drives the timeline: HUD's yearly releases, each fiscal year's Fair
+  Market Rents and Income Limits; the tax credit projects by year placed in
+  service.
+- Folders: `rents/` (Fair Market Rents, a page a place), `limits/` (Income
+  Limits, a page a place), `lihtc/` (tax credit projects, a page a project,
+  filed by state and county).
+
+## Pages
+
+Each page goes: an overview a reader can stop at, the detail, about this
+page, its sources. The words are the largest page's of its kind, a tenth
+over and rounded up. Every page here is the importer's; only
+`.import/reading.md` and `.import/faq.md` are written by hand.
+
+| Page | Its one job | Overview | Words, at most |
+| --- | --- | --- | --- |
+| README.md | What the data points to: rent over the years, against income, the states compared, tax credit housing | What the data points to | 5800 |
+| FAQ.md | The 33 questions a reader can answer from the book, each with its answer and its page | the opening | 3400 |
+| rents/\<State\>.md | A state's rent over the years, its places compared, and the way to each county's page | Questions | 18900 |
+| limits/\<State\>.md | A state's income limits, a row a place | Places | 2900 |
+| lihtc/\<State\>.md | A state's tax credit projects by county, and the way to each project | Counties | 2800 |
+
+## Top questions, ranked
+
+Ranked as the five front-page questions below (`front-trend`, `front-income`,
+`front-burden`, `front-dear`, `front-credits`), and for a state the four under
+`## A state's page`, kept whole. The findings under "What the data points
+to" are cut to a line and a link. The 33 questions of FAQ.md are answered on
+the pages they name, not repeated here. Left out: a county's own page's
+questions; why rents moved, which HUD's files do not say.
+
+## Budget
+
+The front page and FAQ together: under 9,200 words (8,291 on 2026-11-28). A
+page over its budget is a warning at a commit, and a question for the person,
+not a block.
+
 ## The front page (the nation)
 
 ### Question: front-trend

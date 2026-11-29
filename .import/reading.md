@@ -27,7 +27,7 @@ whose rents HUD sets by town, is left out of them, as in faq.md); a
 state's figures are its places', its counties or in New England its
 towns. A median is of places, each counted once, not of people.
 
-Drafted by a deputy of the seat (2026-11-28) for the person's yes; not yet settled.
+Drafted by a deputy of the seat (2026-11-28); settled by the person's yes, 2026-11-28 (their open questions are listed in the seat's tasks).
 (SPEC R1: the sheet is the next five sections; the questions and findings
 below them are R2 and R3, as before.)
 
